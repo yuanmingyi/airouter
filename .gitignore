@@ -28,6 +28,55 @@ vendor/
 backend/.gocache/
 
 # ===================
+# Java / Maven / Spring Boot 后端
+# ===================
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Java 编译产物
+*.class
+*.log
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# Spring Boot
+spring-boot-*.log
+application-*.yml
+application-*.properties
+!application.example.yml
+!application.example.properties
+
+# IDE - Java specific
+.idea/
+*.iml
+*.iws
+*.ipr
+.eclipse/
+.metadata/
+.recommenders/
+.settings/
+.classpath
+.project
+
+# MyBatis-Plus 生成器
+mybatis-plus-generator/
+
+# ===================
 # Node.js / Vue 前端
 # ===================
 node_modules/
@@ -119,13 +168,9 @@ AGENTS.md
 scripts
 .code-review-state
 openspec/
-docs/
 code-reviews/
 AGENTS.md
 backend/cmd/server/server
 deploy/docker-compose.override.yml
 .gocache/
 vite.config.js
-!docs/
-docs/*
-!docs/dependency-security.md
